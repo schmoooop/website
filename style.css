@@ -2,13 +2,14 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background: #f7f7f7;
-  color: #222;
+  background: #fdfcff;
+  color: #231b4b;
 }
 
 header {
   padding: 4rem 2rem;
-  background: white;
+  background: rgb(62, 53, 113);
+  color: #f7f7f7;
   text-align: center;
 }
 
@@ -19,7 +20,7 @@ main {
 }
 
 section {
-  background: white;
+  background: rgb(246, 237, 225);
   margin-bottom: 1.5rem;
   padding: 1.5rem;
   border-radius: 12px;
